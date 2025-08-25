@@ -1,0 +1,23 @@
+{
+    "name": "chatbot-gemini",
+    "version": "1.0.0",
+    "private": true,
+    "main": "src/server.js",
+    "scripts": {
+        "start": "NODE_ENV=production node src/server.js",
+        "dev": "nodemon src/server.js",
+        "build:frontend": "cd ../frontend && npm ci && npm run build"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.2.1",
+        "axios": "^1.11.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.6.1",
+        "express": "^4.21.2",
+        "sqlite3": "^5.1.7",
+        "path": "^0.12.7"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    }
+}
